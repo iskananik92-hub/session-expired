@@ -1,20 +1,20 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The entry line: a rewrite of "your session has expired, please log in
-// again" that is funny and painful. Concrete detail (2:47 a.m., 3 hours of
-// unsaved work), a clear mechanism (the expiry takes the work with it),
-// and the twist lands on the final words.
+// The entry line: the expired-session notice, rewritten to hurt.
+// Concrete detail (214 words, mid-sentence) + mechanism (held hostage)
+// + the twist lands on the final words: the captor is the rescue link.
 const LINE =
-  "Your session expired at 2:47 a.m. — so did 3 hours of unsaved work. Log in again: your password still works, your progress doesn't.";
+  "Your session expired mid-sentence. Your last 214 words are now being held hostage by a 'Forgot password?' link.";
+
+// Self-check the sealed gate: entry.txt must be 1-199 characters,
+// UTF-8 text, not only whitespace. Fail loudly instead of writing
+// an invalid entry.
+const chars = [...LINE];
+if (chars.length < 1 || chars.length > 199 || LINE.trim().length === 0) {
+  throw new Error(`entry line fails the 1-199 character gate: ${chars.length} characters`);
+}
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
-
-// Self-check the gate: 1-199 characters, not only whitespace.
-if (LINE.length < 1 || LINE.length > 199 || LINE.trim().length === 0) {
-  throw new Error(`entry length ${LINE.length} is outside the 1-199 gate`);
-}
-
-writeFileSync(join(outDir, "entry.txt"), LINE + "\n", "utf8");
-console.log(`wrote ${LINE.length} chars to ${join(outDir, "entry.txt")}`);
+writeFileSync(join(outDir, "entry.txt"), LINE, "utf8");
