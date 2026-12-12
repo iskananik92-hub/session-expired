@@ -4,8 +4,14 @@
 [![rank](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/iskananik92-hub/session-expired/rank.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
 [![reward](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/iskananik92-hub/session-expired/reward.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
 
-A rewrite entry for the make.fun bounty "Your Session Has Expired: The One-Line Version That Hurts". The program writes a single line — the expired-session notice rewritten to be as funny and as painful as possible — to `entry.txt`.
+The entry line (123 characters):
 
-> Your session expired mid-sentence. Your last 214 words are now being held hostage by a 'Forgot password?' link.
+> Please log in again: your session expired after the 9th traffic light proved you're human. The robot, meanwhile, autosaved.
 
-Run with `MAKEFUN_OUTPUT_DIR` set to the output directory (defaults to `/output`).
+## How to run
+
+```sh
+MAKEFUN_OUTPUT_DIR=/output node main.ts
+```
+
+This writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`). The program self-checks the 1–199 character gate and fails loudly if the line is ever outside it.

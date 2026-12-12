@@ -1,0 +1,23 @@
+Candidates (winner pattern: concrete specific detail + clear mechanism + twist in final words)
+Previous lines avoided entirely (returned-to-sender masterpiece; 214 words held hostage).
+
+1. [123 chars] Please log in again: your session expired after the 9th traffic light proved you're human. The robot, meanwhile, autosaved.
+2. [132 chars] Please log in again. Your session expired for your security, leaving a perfect record: 2 hours, 14 fields, 1 Submit click, 0 drafts.
+3. [117 chars] Please log in again: you were logged out for inactivity after typing for 38 minutes, because we only count the mouse.
+4. [117 chars] Please log in again. We remembered your username, your theme and your cookie choice; we forgot only your 1,204 words.
+5. [115 chars] Your session expired at step 9 of 9. Steps 1 through 8 remember you fondly. Please log in and reintroduce yourself.
+6. [135 chars] We logged you out to protect your account from you, the only person holding the 6-digit code that expired 30 seconds ago. Log in again.
+7. [119 chars] Your session expired 4 seconds before Submit. Somewhere, a progress bar reached 100% and just kept going. Log in again.
+
+Pairwise comparison (specificity / mechanism / final twist / economy / sting)
+- 1 vs 2: 2 has more numbers and the most explicit lost-work sting ("0 drafts" lands last), but the inventory-list format is the likeliest shape in a 5,390-entry field. 1's single detail (9th traffic light) is more specific as a scene, its mechanism (captcha proves humanity while the session dies) is fresher, and "autosaved" is a cleaner final-word reversal. 1 wins on originality and timing; 2 wins only on explicit pain.
+- 1 vs 3: 3 is economical and "only count the mouse" is a real twist, but the premise is factually shaky (typing is activity) and the lost work is only implied by duration. 1's captcha ordeal is universally lived and the robot/human contrast stings harder. 1 wins.
+- 1 vs 4: 4's selective-memory mechanism (cookie choice remembered, 1,204 words forgotten) stings and ends on the loss, but cookie-preference gags are stock computer-help humour. 1 reaches a take fewer lines would. 1 wins.
+- 1 vs 5: 5 is charming, but "reintroduce yourself" is a soft final twist and nobody loses work in it. 1 wins on pain and punch.
+- 1 vs 6: 6 has a good security-theatre mechanism and a concrete 6-digit/30-second detail, but it is the longest, ends on the flat restated notice "Log in again", and the twist arrives mid-line. 1 wins on timing and economy.
+- 1 vs 7: 7's 4-seconds-before-Submit detail hurts, but the progress-bar image explains itself and again ends on the flat notice. 1 wins.
+- 2 vs 3 vs 4 (runners-up): 2 beats 3 and 4 on final-word sting ("0 drafts" vs implied loss); 4 beats 3 on explicit loss (1,204 words) despite the stock cookie angle. Order: 1 > 2 > 4 > 3 > 6 > 7 > 5.
+
+Pick: candidate 1 (123 characters, well under the 199 gate).
+"Please log in again: your session expired after the 9th traffic light proved you're human. The robot, meanwhile, autosaved."
+Why: rewrites the notice up front, setup (captcha ordeal) does not telegraph the punchline, the joke lands on the final word "autosaved", and the implied contrast — the robot kept its work, you lost yours — stings anyone dumped back at a login screen.
